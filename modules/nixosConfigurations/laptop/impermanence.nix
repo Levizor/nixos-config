@@ -64,10 +64,15 @@
         "/etc/NetworkManager/system-connections"
         "/var/lib/bluetooth"
         "/var/lib/tailscale"
+        {
+          directory = "/var/lib/noctalia-greeter";
+          user = "greeter";
+          group = "greeter";
+          mode = "0750";
+        }
       ];
 
       files = [
-        "/etc/ly/save.txt"
         "/etc/machine-id"
         "/etc/ssh/ssh_host_rsa_key"
         "/etc/ssh/ssh_host_rsa_key.pub"
@@ -122,8 +127,11 @@
           ".vscode-oss"
           ".vscode-oss-shared"
           ".config/VSCodium"
+          ".config/aseprite"
+          ".config/godot"
         ]
         ++ map (x: ".local/share/" + x) [
+          "godot"
           "applications"
           "keyrings"
           "pki"
