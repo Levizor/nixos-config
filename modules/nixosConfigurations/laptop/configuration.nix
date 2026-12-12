@@ -51,11 +51,12 @@
         niri
         i3
         umbriel
-        ly
+        noctalia-greeter
         xdg
         stylix
         steam
         sunshine
+        keepassxc
 
         self.diskoConfigurations.laptop
         common
@@ -113,6 +114,8 @@
           ];
         };
       };
+
+
 
       # specialisation."noFirewall".configuration = {
       #   networking.firewall.enable = lib.mkForce false;
