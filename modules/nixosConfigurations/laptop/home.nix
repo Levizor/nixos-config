@@ -61,6 +61,7 @@
         # discord
         pear-desktop
         yt-dlp
+        prismlauncher
       ];
 
       imports = with self.homeModules; [
@@ -82,6 +83,7 @@
         git
         keepassxc
         mpv
+        midi
         nh
         obs
         ssh

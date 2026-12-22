@@ -167,6 +167,7 @@
           "ani-cli"
           "home-manager"
           "toggles"
+          "midi"
           # "vicinae"
           "wpaperd"
           "VSCodium"
