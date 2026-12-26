@@ -45,6 +45,7 @@
 
       imports = with self.nixosModules; [
         ./_hardware-configuration.nix
+        ananicy
         cachyos-kernel
         iets
         # graphical
